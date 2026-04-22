@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 370" role="img" aria-label="Oásis do Corpo Estética e Pilates">
+  <title>Oásis do Corpo</title>
+
+  <!--
+    ================================================================
+    OÁSIS DO CORPO — logo-principal.svg
+    Versão escura (#1a1a1a) — uso em fundos claros (navbar, hero claro)
+    Para fundo escuro: usar logo-footer.svg (#F5F0EB)
+
+    Símbolo: recriação manual por bezier — não é traçado automático.
+    Se houver arquivo original em AI/EPS, substituir este símbolo pelo
+    original para máxima fidelidade.
+
+    Fonte: Nunito 800 (principal) + Nunito 300 (subtítulo)
+    Carregar via Google Fonts no HTML:
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;800&display=swap" rel="stylesheet">
+    ================================================================
+  -->
+
+  <!-- ===== SÍMBOLO ===== -->
+  <!-- Coordenadas raw internas (0–230 × 0–420), transform: translate(15,8) scale(0.85) -->
+  <g fill="#1a1a1a" stroke="#1a1a1a" transform="translate(15, 8) scale(0.85)">
+
+    <!-- Curva em S — loop superior (varre de baixo-esquerda para cima-direita) -->
+    <path d="M 42 214
+             C 4 180, -10 116, 18 70
+             C 46 24, 98 2, 140 18
+             C 166 30, 175 68, 158 103
+             C 142 132, 113 146, 97 154"
+          fill="none"
+          stroke-width="32"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+
+    <!-- Curva em S — loop inferior (continua para baixo-esquerda) -->
+    <path d="M 97 154
+             C 76 165, 60 181, 58 202
+             C 56 222, 67 238, 87 243
+             C 107 248, 126 239, 132 222
+             C 138 205, 133 186, 117 175"
+          fill="none"
+          stroke-width="32"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+
+    <!-- Arco varredor — meia-lua lateral preenchida (asa / braço da figura) -->
+    <path d="M 143 25
+             C 195 60, 232 136, 222 204
+             C 212 272, 176 328, 144 365
+             C 170 325, 198 264, 198 196
+             C 198 128, 167 64, 143 25
+             Z"
+          stroke="none"/>
+
+    <!-- Círculo — cabeça da figura -->
+    <circle cx="154" cy="37" r="17" stroke="none"/>
+
+    <!-- Folha inferior — elemento canto inferior esquerdo -->
+    <path d="M 38 355
+             C 11 336, -3 306, 7 278
+             C 17 250, 49 238, 75 253
+             C 101 268, 108 300, 95 325
+             C 82 350, 54 363, 38 355
+             Z"
+          stroke="none"/>
+
+    <!-- Arco conector pequeno — base da figura, une folha ao arco varredor -->
+    <path d="M 92 323 C 118 338, 140 331, 150 315"
+          fill="none"
+          stroke-width="14"
+          stroke-linecap="round"/>
+
+  </g>
+
+  <!-- ===== TEXTO PRINCIPAL ===== -->
+  <text x="226" y="270"
+        font-family="'Nunito', 'Varela Round', 'Trebuchet MS', Arial, sans-serif"
+        font-weight="800"
+        font-size="126"
+        fill="#1a1a1a">Oásis do Corpo</text>
+
+  <!-- ===== SUBTÍTULO ===== -->
+  <text x="602" y="332"
+        font-family="'Nunito', 'Varela Round', 'Trebuchet MS', Arial, sans-serif"
+        font-weight="300"
+        font-size="37"
+        letter-spacing="9"
+        fill="#1a1a1a">estética e pilates</text>
+
+</svg>

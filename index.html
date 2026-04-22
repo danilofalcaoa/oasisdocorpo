@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Oásis do Corpo — Clínica de estética avançada e pilates em Cuiabá/MT. 14 anos de experiência, +15.000 vidas transformadas. Harmonização facial, corporal e pilates clínico.">
+  <title>Oásis do Corpo | Estética Avançada & Pilates · Cuiabá/MT</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- ASSET-LOGO: favicon
+       Dimensão: 32x32px e 180x180px (apple-touch-icon)
+       Formato: PNG com fundo transparente
+       Arquivo: assets/logo/favicon.png -->
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+
+      <!-- ASSET-LOGO: logo-navbar
+           Dimensão: 120px de largura / 36px de altura (desktop) · 100px (mobile)
+           Formato: SVG ou PNG com fundo transparente
+           Versão: escura (#2A1810) para fundo claro do navbar
+           Arquivo: assets/logo/logo-principal.svg -->
+      <a href="#hero" class="navbar__logo">
+        <img src="assets/logo/logo-principal.png" alt="Oásis do Corpo" height="44">
+      </a>
+
+      <nav class="navbar__nav" id="navbarNav" aria-label="Menu principal">
+        <ul class="navbar__links" role="list">
+          <li><a href="#servicos" class="navbar__link">Tratamentos</a></li>
+          <li><a href="#diferenciais" class="navbar__link">Diferenciais</a></li>
+          <li><a href="#sobre" class="navbar__link">Sobre</a></li>
+          <li><a href="#depoimentos" class="navbar__link">Depoimentos</a></li>
+          <li><a href="#faq" class="navbar__link">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <a href="https://wa.me/5565981730182?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20minha%20avalia%C3%A7%C3%A3o%20gratuita!"
+         class="btn btn--primary navbar__cta"
+         target="_blank" rel="noopener">
+        Agendar avaliação
+      </a>
+
+      <button class="navbar__hamburger" id="navbarToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navbarNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+
+      <!-- ASSET-IMAGEM: hero-background
+           Local: fundo da seção hero, imagem de fundo full-width
+           Dimensão: 1440x900px (desktop) · 768x700px (tablet) · 375x600px (mobile)
+           Proporção: 16:9 desktop / 4:5 mobile
+           Contexto: Fotografia da Dra. Laryssa ou ambiente acolhedor da clínica com iluminação natural quente.
+                     Tom: bege, creme, pele saudável. Mulher real, olhar sereno e confiante.
+                     Evitar: fundo branco clínico, foto de banco de imagens genérica.
+           Formato: JPG ou WebP — máximo 300KB após compressão
+           Arquivo: assets/images/hero-bg.jpg -->
+      <div class="hero__bg" style="background-image: url('assets/images/hero-bg.jpg')"></div>
+      <div class="hero__overlay"></div>
+
+      <div class="container hero__content">
+        <span class="hero__eyebrow fade-up">Cuiabá/MT · 14 anos de excelência</span>
+
+        <h1 class="hero__headline fade-up">
+          Quando é bem feito,<br>
+          não parece tratamento.<br>
+          <em>Parece você.</em>
+        </h1>
+
+        <p class="hero__subheadline fade-up">
+          14 anos cuidando de mulheres em Cuiabá que decidiram parar de se colocar
+          em último lugar. Mais de 15.000 vidas transformadas com resultado que
+          respeita quem você é.
+        </p>
+
+        <div class="hero__actions fade-up">
+          <a href="https://wa.me/5565981730182?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20minha%20avalia%C3%A7%C3%A3o%20gratuita!"
+             class="btn btn--cta btn--lg"
+             target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Agendar minha avaliação gratuita
+          </a>
+          <a href="#servicos" class="btn btn--ghost">Ver os tratamentos</a>
+        </div>
+
+        <div class="hero__trust fade-up">
+          <div class="trust-item">
+            <strong class="trust-item__number">14</strong>
+            <span class="trust-item__label">anos de clínica</span>
+          </div>
+          <div class="trust-divider" aria-hidden="true"></div>
+          <div class="trust-item">
+            <strong class="trust-item__number">15.000+</strong>
+            <span class="trust-item__label">vidas transformadas</span>
+          </div>
+          <div class="trust-divider" aria-hidden="true"></div>
+          <div class="trust-item">
+            <strong class="trust-item__number">★ 4,9</strong>
+            <span class="trust-item__label">no Google</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROPOSTA / BENEFÍCIOS ========== -->
+    <section class="benefits" id="beneficios">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-eyebrow">A diferença que você sente</span>
+          <h2 class="section-title">Você não quer parecer outra pessoa</h2>
+          <p class="section-subtitle">
+            Você quer se ver no espelho e reconhecer a melhor versão de você mesma.
+            Aqui na Oásis do Corpo, cada tratamento começa com uma escuta. Seu rosto,
+            seu corpo, sua história. O resultado que a gente busca não chama atenção:
+            é o que você percebe quando se olha e pensa "sou eu, só que com mais vida".
+          </p>
+        </div>
+
+        <div class="benefits__grid">
+
+          <div class="benefit-card fade-up">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                <circle cx="12" cy="9" r="2.5"/>
+              </svg>
+            </div>
+            <div class="benefit-card__body">
+              <h3 class="benefit-card__title">Resultado que não grita, confirma</h3>
+              <p class="benefit-card__text">Traços respeitados, identidade preservada. Quando é bem feito, ninguém percebe que foi feito.</p>
+            </div>
+          </div>
+
+          <div class="benefit-card fade-up">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/>
+                <rect x="9" y="3" width="6" height="4" rx="1"/>
+                <path d="M9 12l2 2 4-4"/>
+              </svg>
+            </div>
+            <div class="benefit-card__body">
+              <h3 class="benefit-card__title">Protocolo montado para você</h3>
+              <p class="benefit-card__text">Não é procedimento genérico aplicado em série. É um projeto pensado para o seu caso específico.</p>
+            </div>
+          </div>
+
+          <div class="benefit-card fade-up">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4.5 12.5l3 3 7-7"/>
+                <path d="M20 6a9 9 0 11-16.9 2.3"/>
+              </svg>
+            </div>
+            <div class="benefit-card__body">
+              <h3 class="benefit-card__title">Base em saúde, não só estética</h3>
+              <p class="benefit-card__text">Formação em dermato funcional e saúde da pele: as especialistas entendem o corpo, não só o procedimento disponível na agenda.</p>
+            </div>
+          </div>
+
+          <div class="benefit-card fade-up">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M12 8v4l3 3"/>
+              </svg>
+            </div>
+            <div class="benefit-card__body">
+              <h3 class="benefit-card__title">14 anos em Cuiabá</h3>
+              <p class="benefit-card__text">Você é atendida por quem já viu esse caso antes e sabe exatamente o que funciona, o que não funciona e o que é seguro para você.</p>
+            </div>
+          </div>
+
+          <div class="benefit-card fade-up">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
+                <polyline points="9 22 9 12 15 12 15 22"/>
+              </svg>
+            </div>
+            <div class="benefit-card__body">
+              <h3 class="benefit-card__title">Facial, corporal e pilates no mesmo espaço</h3>
+              <p class="benefit-card__text">Tratamento de pele, harmonização e movimento integrados. Cuidado que considera o corpo por inteiro.</p>
+            </div>
+          </div>
+
+          <div class="benefit-card fade-up">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+            </div>
+            <div class="benefit-card__body">
+              <h3 class="benefit-card__title">Premiada internacionalmente</h3>
+              <p class="benefit-card__text">Reconhecimento no palco da Broadway. Atualização técnica que inclui estudos na Itália. O nível técnico da clínica tem comprovação.</p>
+            </div>
+          </div>
+
+          <div class="benefit-card fade-up">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+              </svg>
+            </div>
+            <div class="benefit-card__body">
+              <h3 class="benefit-card__title">O espaço que vira seu cantinho de autocuidado</h3>
+              <p class="benefit-card__text">Não só o resultado no espelho. A sensação de que existe um lugar que é seu, onde você é prioridade.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVIÇOS ========== -->
+    <section class="services" id="servicos">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-eyebrow">Tratamentos</span>
+          <h2 class="section-title">O que podemos fazer por você</h2>
+          <p class="section-subtitle">Cada tratamento é pensado de forma individual. Você não recebe o que é mais popular. Recebe o que é mais adequado para você.</p>
+        </div>
+
+        <div class="services__grid">
+
+          <div class="service-card fade-up">
+            <!-- ASSET-IMAGEM: servico-harmonizacao
+                 Dimensão: 400x260px, proporção 3:2
+                 Contexto: resultado natural de harmonização facial, foco no rosto, iluminação suave
+                 Formato: JPG/WebP
+                 Arquivo: assets/images/servico-harmonizacao.jpg -->
+            <div class="service-card__img-wrap">
+              <img src="assets/images/servico-harmonizacao.jpg" alt="Harmonização Facial" loading="lazy">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__name">Harmonização Facial</h3>
+              <p class="service-card__desc">Botox e preenchimento com foco em naturalidade. O resultado não chama atenção, ele se integra. Você continua sendo você, só que com o olhar mais descansado e os traços no lugar certo.</p>
+            </div>
+          </div>
+
+          <div class="service-card fade-up">
+            <!-- ASSET-IMAGEM: servico-metodo
+                 Dimensão: 400x260px, proporção 3:2
+                 Contexto: retrato elegante de mulher com pele saudável, bem iluminada
+                 Formato: JPG/WebP
+                 Arquivo: assets/images/servico-metodo.jpg -->
+            <div class="service-card__img-wrap">
+              <img src="assets/images/servico-metodo.jpg" alt="Método Exclusivo de Rejuvenescimento" loading="lazy">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__name">Método Exclusivo de Rejuvenescimento</h3>
+              <p class="service-card__desc">Protocolo próprio da Dra. Laryssa com resultado de até 10 anos mais jovem sem exageros, sem filtros. Desenvolvido com base em 14 anos de prática e atualização técnica internacional.</p>
+            </div>
+          </div>
+
+          <div class="service-card fade-up">
+            <!-- ASSET-IMAGEM: servico-corporal
+                 Dimensão: 400x260px, proporção 3:2
+                 Contexto: tratamento corporal em andamento, ambiente limpo e acolhedor
+                 Formato: JPG/WebP
+                 Arquivo: assets/images/servico-corporal.jpg -->
+            <div class="service-card__img-wrap">
+              <img src="assets/images/servico-corporal.jpg" alt="Estética Corporal" loading="lazy">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__name">Estética Corporal</h3>
+              <p class="service-card__desc">Criolipólise, Endolifting e Harmonização Corporal para modelar sem cirurgia. Tratamentos que respeitam o tempo de resposta do seu corpo e entregam resultado progressivo e duradouro.</p>
+            </div>
+          </div>
+
+          <div class="service-card fade-up">
+            <!-- ASSET-IMAGEM: servico-slim
+                 Dimensão: 400x260px, proporção 3:2
+                 Contexto: imagem que transmite leveza, resultado, transformação corporal real
+                 Formato: JPG/WebP
+                 Arquivo: assets/images/servico-slim.jpg -->
+            <div class="service-card__img-wrap">
+              <img src="assets/images/servico-slim.jpg" alt="Projeto Oásis Slim" loading="lazy">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__name">Projeto Oásis Slim</h3>
+              <p class="service-card__desc">Programa estruturado de emagrecimento. Não é uma sessão avulsa, é um projeto pensado para você. Combinação de tratamentos e orientação com método, não improviso.</p>
+            </div>
+          </div>
+
+          <div class="service-card fade-up">
+            <!-- ASSET-IMAGEM: servico-lipoescultura
+                 Dimensão: 400x260px, proporção 3:2
+                 Contexto: ambiente de atendimento profissional, sensação de cuidado especializado
+                 Formato: JPG/WebP
+                 Arquivo: assets/images/servico-lipoescultura.jpg -->
+            <div class="service-card__img-wrap">
+              <img src="assets/images/servico-lipoescultura.jpg" alt="Lipoescultura Gessada" loading="lazy">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__name">Lipoescultura Gessada</h3>
+              <p class="service-card__desc">Metodologia reconhecida mundialmente para celulite, flacidez e gordura localizada. Resultado possível já na primeira sessão. De 6 a 10 sessões para transformação completa.</p>
+            </div>
+          </div>
+
+          <div class="service-card fade-up">
+            <!-- ASSET-IMAGEM: servico-pilates
+                 Dimensão: 400x260px, proporção 3:2
+                 Contexto: espaço do pilates da clínica com equipamento, ambiente acolhedor
+                 Formato: JPG/WebP
+                 Arquivo: assets/images/servico-pilates.jpg -->
+            <div class="service-card__img-wrap">
+              <img src="assets/images/servico-pilates.jpg" alt="Pilates Clínico" loading="lazy">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__name">Pilates Clínico</h3>
+              <p class="service-card__desc">Para mulheres que querem cuidar do corpo de dentro pra fora. Turmas para todos os níveis. Aula experimental disponível para você conhecer antes de qualquer compromisso.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="services__cta fade-up">
+          <a href="https://wa.me/5565981730182?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20tratamentos%20da%20Oásis%20do%20Corpo!"
+             class="btn btn--primary"
+             target="_blank" rel="noopener">
+            Falar sobre os tratamentos
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== VÍDEOS: TRANSFORMAÇÕES ========== -->
+    <section class="videos" id="videos">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-eyebrow">Resultados reais</span>
+          <h2 class="section-title">Transformações que falam por si</h2>
+          <p class="section-subtitle">Clientes reais, resultados reais. Toque para ver os depoimentos.</p>
+        </div>
+
+        <div class="resultados__carousel">
+          <div class="resultados__track-wrapper">
+            <div class="resultados__track" id="resultadosTrack">
+
+              <!-- ASSET-VIDEO: depoimento-01
+                   Local: carrossel de transformações
+                   Dimensão do card: 220x390px (proporção 9:16)
+                   Contexto: vídeo de depoimento ou resultado de cliente — reel vertical estilo Instagram
+                   Formato: MP4 (H.264), poster JPG
+                   Arquivo: assets/videos/video-01.mp4 / assets/images/poster-01.jpg -->
+              <div class="resultado-card fade-up">
+                <div class="resultado-card__poster">
+                  <div class="resultado-card__placeholder" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                  </div>
+                </div>
+                <video src="assets/videos/video-01.mp4" loop playsinline preload="none" poster="assets/images/poster-01.jpg" aria-label="Depoimento de cliente 1"></video>
+              </div>
+
+              <!-- ASSET-VIDEO: depoimento-02
+                   Arquivo: assets/videos/video-02.mp4 / assets/images/poster-02.jpg -->
+              <div class="resultado-card fade-up">
+                <div class="resultado-card__poster">
+                  <div class="resultado-card__placeholder" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                  </div>
+                </div>
+                <video src="assets/videos/video-02.mp4" loop playsinline preload="none" poster="assets/images/poster-02.jpg" aria-label="Depoimento de cliente 2"></video>
+              </div>
+
+              <!-- ASSET-VIDEO: depoimento-03
+                   Arquivo: assets/videos/video-03.mp4 / assets/images/poster-03.jpg -->
+              <div class="resultado-card fade-up">
+                <div class="resultado-card__poster">
+                  <div class="resultado-card__placeholder" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                  </div>
+                </div>
+                <video src="assets/videos/video-03.mp4" loop playsinline preload="none" poster="assets/images/poster-03.jpg" aria-label="Depoimento de cliente 3"></video>
+              </div>
+
+              <!-- ASSET-VIDEO: depoimento-04
+                   Arquivo: assets/videos/video-04.mp4 / assets/images/poster-04.jpg -->
+              <div class="resultado-card fade-up">
+                <div class="resultado-card__poster">
+                  <div class="resultado-card__placeholder" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                  </div>
+                </div>
+                <video src="assets/videos/video-04.mp4" loop playsinline preload="none" poster="assets/images/poster-04.jpg" aria-label="Depoimento de cliente 4"></video>
+              </div>
+
+              <!-- ASSET-VIDEO: depoimento-05
+                   Arquivo: assets/videos/video-05.mp4 / assets/images/poster-05.jpg -->
+              <div class="resultado-card fade-up">
+                <div class="resultado-card__poster">
+                  <div class="resultado-card__placeholder" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                  </div>
+                </div>
+                <video src="assets/videos/video-05.mp4" loop playsinline preload="none" poster="assets/images/poster-05.jpg" aria-label="Depoimento de cliente 5"></video>
+              </div>
+
+              <!-- ASSET-VIDEO: depoimento-06
+                   Arquivo: assets/videos/video-06.mp4 / assets/images/poster-06.jpg -->
+              <div class="resultado-card fade-up">
+                <div class="resultado-card__poster">
+                  <div class="resultado-card__placeholder" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                  </div>
+                </div>
+                <video src="assets/videos/video-06.mp4" loop playsinline preload="none" poster="assets/images/poster-06.jpg" aria-label="Depoimento de cliente 6"></video>
+              </div>
+
+              <!-- ASSET-VIDEO: depoimento-07
+                   Arquivo: assets/videos/video-07.mp4 / assets/images/poster-07.jpg -->
+              <div class="resultado-card fade-up">
+                <div class="resultado-card__poster">
+                  <div class="resultado-card__placeholder" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                  </div>
+                </div>
+                <video src="assets/videos/video-07.mp4" loop playsinline preload="none" poster="assets/images/poster-07.jpg" aria-label="Depoimento de cliente 7"></video>
+              </div>
+
+              <!-- ASSET-VIDEO: depoimento-08
+                   Arquivo: assets/videos/video-08.mp4 / assets/images/poster-08.jpg -->
+              <div class="resultado-card fade-up">
+                <div class="resultado-card__poster">
+                  <div class="resultado-card__placeholder" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                  </div>
+                </div>
+                <video src="assets/videos/video-08.mp4" loop playsinline preload="none" poster="assets/images/poster-08.jpg" aria-label="Depoimento de cliente 8"></video>
+              </div>
+
+              <!-- ASSET-VIDEO: depoimento-09
+                   Arquivo: assets/videos/video-09.mp4 / assets/images/poster-09.jpg -->
+              <div class="resultado-card fade-up">
+                <div class="resultado-card__poster">
+                  <div class="resultado-card__placeholder" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                  </div>
+                </div>
+                <video src="assets/videos/video-09.mp4" loop playsinline preload="none" poster="assets/images/poster-09.jpg" aria-label="Depoimento de cliente 9"></video>
+              </div>
+
+              <!-- ASSET-VIDEO: depoimento-10
+                   Arquivo: assets/videos/video-10.mp4 / assets/images/poster-10.jpg -->
+              <div class="resultado-card fade-up">
+                <div class="resultado-card__poster">
+                  <div class="resultado-card__placeholder" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                  </div>
+                </div>
+                <video src="assets/videos/video-10.mp4" loop playsinline preload="none" poster="assets/images/poster-10.jpg" aria-label="Depoimento de cliente 10"></video>
+              </div>
+
+            </div><!-- /track -->
+          </div><!-- /track-wrapper -->
+
+          <div class="resultados__controls">
+            <button class="carousel-btn" id="resultadosPrev" aria-label="Anterior">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="carousel-dots" id="resultadosDots" role="tablist" aria-label="Navegação do carrossel"></div>
+            <button class="carousel-btn" id="resultadosNext" aria-label="Próximo">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+
+          <p class="resultados__hint">Toque no vídeo para reproduzir</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== COMO FUNCIONA ========== -->
+    <section class="how-it-works" id="como-funciona">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-eyebrow">Simples assim</span>
+          <h2 class="section-title">Como começar o seu cuidado</h2>
+          <p class="section-subtitle">Sem formulário complicado. Sem pressão. Você decide no seu tempo.</p>
+        </div>
+
+        <div class="steps">
+
+          <div class="step fade-up">
+            <div class="step__number" aria-hidden="true">01</div>
+            <div class="step__content">
+              <h3 class="step__title">Você nos chama no WhatsApp</h3>
+              <p class="step__desc">Sem fila de espera. Você manda uma mensagem e a gente responde no mesmo dia.</p>
+            </div>
+          </div>
+
+          <div class="step__connector" aria-hidden="true"></div>
+
+          <div class="step fade-up">
+            <div class="step__number" aria-hidden="true">02</div>
+            <div class="step__content">
+              <h3 class="step__title">Agendamos sua avaliação gratuita</h3>
+              <p class="step__desc">Você vem até a clínica, conversa com nossas especialistas e elas entendem o que você quer e o que faz sentido para o seu caso.</p>
+            </div>
+          </div>
+
+          <div class="step__connector" aria-hidden="true"></div>
+
+          <div class="step fade-up">
+            <div class="step__number" aria-hidden="true">03</div>
+            <div class="step__content">
+              <h3 class="step__title">Recebe o plano do seu tratamento</h3>
+              <p class="step__desc">Sem pressão, sem pacote genérico. A gente apresenta o que recomendamos e você decide com clareza, no seu tempo.</p>
+            </div>
+          </div>
+
+          <div class="step__connector" aria-hidden="true"></div>
+
+          <div class="step fade-up">
+            <div class="step__number" aria-hidden="true">04</div>
+            <div class="step__content">
+              <h3 class="step__title">Começa o seu projeto de cuidado</h3>
+              <p class="step__desc">Cada sessão é acompanhada de perto. O resultado vai sendo construído com você, não aplicado em você.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== DIFERENCIAIS ========== -->
+    <section class="differentials" id="diferenciais">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-eyebrow">Por que a Oásis</span>
+          <h2 class="section-title">O que faz essa clínica diferente</h2>
+        </div>
+
+        <div class="differentials__list">
+
+          <div class="differential-item fade-up">
+            <div class="differential-item__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M12 8v4l3 3"/>
+              </svg>
+            </div>
+            <div class="differential-item__body">
+              <h3 class="differential-item__title">14 anos de experiência clínica em Cuiabá, não em promessa</h3>
+              <p class="differential-item__desc">Quando você chega aqui, está sendo atendida por quem já cuidou de mais de 15.000 mulheres. Isso significa que nossas especialistas já viram o seu caso antes. Elas sabem o que funciona, o que não funciona e o que pode ser feito com segurança no seu caso específico.</p>
+            </div>
+          </div>
+
+          <div class="differential-item fade-up">
+            <div class="differential-item__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+              </svg>
+            </div>
+            <div class="differential-item__body">
+              <h3 class="differential-item__title">Formação em Dermato Funcional: estética com base em saúde</h3>
+              <p class="differential-item__desc">A maioria das esteticistas aprende técnica. As especialistas da Oásis estudaram o corpo. A formação em dermato funcional e saúde da pele significa que o tratamento considera a biologia da sua pele, não só o procedimento disponível na agenda. Você não recebe o que é mais popular. Recebe o que é mais adequado para você.</p>
+            </div>
+          </div>
+
+          <div class="differential-item fade-up">
+            <div class="differential-item__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+            </div>
+            <div class="differential-item__body">
+              <h3 class="differential-item__title">Premiação internacional no palco da Broadway</h3>
+              <p class="differential-item__desc">Um reconhecimento conquistado com anos de dedicação técnica e entrega real. Não é marketing, é prova de quem chegou a um nível de excelência reconhecido fora do Brasil. Atualização técnica constante, incluindo períodos de estudo na Itália.</p>
+            </div>
+          </div>
+
+          <div class="differential-item fade-up">
+            <div class="differential-item__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.5 10c-.83 0-1.5-.67-1.5-1.5v-5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5v5c0 .83-.67 1.5-1.5 1.5z"/>
+                <path d="M20.5 10H19V8.5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
+                <path d="M9.5 14c.83 0 1.5.67 1.5 1.5v5c0 .83-.67 1.5-1.5 1.5S8 21.33 8 20.5v-5c0-.83.67-1.5 1.5-1.5z"/>
+                <path d="M3.5 14H5v1.5c0 .83-.67 1.5-1.5 1.5S2 16.33 2 15.5 2.67 14 3.5 14z"/>
+                <path d="M14 14.5c0-.83.67-1.5 1.5-1.5h5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5h-5c-.83 0-1.5-.67-1.5-1.5z"/>
+                <path d="M15.5 19H14v1.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5z"/>
+                <path d="M10 9.5C10 8.67 9.33 8 8.5 8h-5C2.67 8 2 8.67 2 9.5S2.67 11 3.5 11h5c.83 0 1.5-.67 1.5-1.5z"/>
+                <path d="M8.5 5H10V3.5C10 2.67 9.33 2 8.5 2S7 2.67 7 3.5 7.67 5 8.5 5z"/>
+              </svg>
+            </div>
+            <div class="differential-item__body">
+              <h3 class="differential-item__title">Método exclusivo de rejuvenescimento desenvolvido pela Dra. Laryssa</h3>
+              <p class="differential-item__desc">Não é um protocolo comprado de distribuidor. É um método criado com base em 14 anos de prática clínica e atualização contínua. Você não está sendo tratada com uma fórmula genérica. Está sendo cuidada por quem desenvolveu o próprio caminho.</p>
+            </div>
+          </div>
+
+          <div class="differential-item fade-up">
+            <div class="differential-item__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+              </svg>
+            </div>
+            <div class="differential-item__body">
+              <h3 class="differential-item__title">Um espaço que vira seu cantinho favorito de autocuidado</h3>
+              <p class="differential-item__desc">"Desde a primeira vez que entrei, me senti acolhida. O ambiente transmite confiança e eu simplesmente amo esse lugar. Virou meu cantinho favorito de autocuidado." Isso é o que a gente quer que você sinta. Não só o resultado no espelho, mas a sensação de que existe um lugar que é seu.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SOBRE AS ESPECIALISTAS ========== -->
+    <section class="about" id="sobre">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-eyebrow">Quem cuida de você</span>
+          <h2 class="section-title">As irmãs por trás da Oásis</h2>
+          <p class="section-subtitle">
+            A Oásis do Corpo foi construída por Thayssa e Laryssa Borges — de mãos dadas, desde o primeiro dia.
+            Duas especialistas com olhares complementares, unidas pela mesma missão: cuidar de você
+            com técnica, afeto e resultado real.
+          </p>
+        </div>
+
+        <div class="about__team">
+
+          <div class="team-card fade-up">
+            <!-- ASSET-IMAGEM: dra-thayssa-retrato
+                 Dimensão: 400x530px, proporção 3:4
+                 Contexto: Retrato profissional da Dra. Thayssa Borges. Iluminação natural suave.
+                           Expressão: confiante, acolhedora. Ambiente da clínica ou fundo neutro creme.
+                 Formato: JPG/WebP
+                 Arquivo: assets/images/dra-thayssa.jpg -->
+            <img src="assets/images/dra-thayssa.png" alt="Dra. Thayssa Borges" class="team-card__photo" loading="lazy">
+            <div class="team-card__content">
+              <h3 class="team-card__name">Dra. Thayssa Borges</h3>
+              <p class="team-card__role">Especialista em Estética & Saúde da Pele · Co-fundadora</p>
+              <div class="about__divider" aria-hidden="true"></div>
+              <p class="about__text">
+                Thayssa acredita que o resultado começa antes do procedimento. É a especialista
+                responsável pela curadoria de protocolos de pele da Oásis — escolhendo os produtos
+                certos, usados da forma correta, para potencializar cada tratamento e manter a saúde
+                da pele por muito mais tempo.
+              </p>
+              <p class="about__text">
+                Ao lado da irmã Laryssa, transformou a Oásis em muito mais do que uma clínica estética.
+                Em um espaço onde cada cliente é vista, escutada e cuidada com intenção.
+              </p>
+              <div class="about__credentials">
+                <div class="credential">
+                  <strong>Estética Avançada</strong>
+                  <span>Especialista em pele</span>
+                </div>
+                <div class="credential">
+                  <strong>Curadoria Clínica</strong>
+                  <span>Protocolos e produtos</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="team-card fade-up">
+            <!-- ASSET-IMAGEM: dra-laryssa-retrato
+                 Dimensão: 400x530px, proporção 3:4
+                 Contexto: Retrato profissional da Dra. Laryssa Borges. Iluminação natural suave.
+                           Expressão: confiante, acolhedora. Ambiente da clínica ou fundo neutro creme.
+                 Formato: JPG/WebP
+                 Arquivo: assets/images/dra-laryssa.jpg -->
+            <img src="assets/images/dra-laryssa.png" alt="Dra. Laryssa Borges" class="team-card__photo" loading="lazy">
+            <div class="team-card__content">
+              <h3 class="team-card__name">Dra. Laryssa Borges</h3>
+              <p class="team-card__role">Dermato Funcional · Fundadora da Oásis do Corpo</p>
+              <div class="about__divider" aria-hidden="true"></div>
+              <p class="about__text">
+                Ela poderia ter ficado no concurso público — é analista judiciária concursada pelo TJMT.
+                Mas havia algo que ela precisava construir. Foram 14 anos de estudo, de renúncia e viagens
+                para aprender, incluindo um período na Itália, e de atendimento cara a cara com mais de
+                15.000 mulheres que chegavam inseguras e saíam diferentes.
+              </p>
+              <p class="about__text">
+                Desenvolveu seu próprio método exclusivo de rejuvenescimento, foi premiada no palco da
+                Broadway e defende que a estética é autocuidado — o momento em que uma mulher decide
+                que merece ser prioridade na própria vida.
+              </p>
+              <div class="about__credentials">
+                <div class="credential">
+                  <strong>Dermato Funcional</strong>
+                  <span>Formação em saúde da pele</span>
+                </div>
+                <div class="credential">
+                  <strong>14 anos</strong>
+                  <span>de prática clínica</span>
+                </div>
+                <div class="credential">
+                  <strong>Premiada</strong>
+                  <span>Broadway, Nova York</span>
+                </div>
+                <div class="credential">
+                  <strong>15.000+</strong>
+                  <span>atendimentos realizados</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== DEPOIMENTOS ========== -->
+    <section class="testimonials" id="depoimentos">
+      <div class="container">
+
+        <div class="section-header fade-up">
+          <span class="section-eyebrow" style="color: var(--color-primary)">O que as clientes dizem</span>
+          <h2 class="section-title" style="color: var(--color-text-light)">O resultado que não se explica, se percebe</h2>
+        </div>
+
+        <div class="stats fade-up">
+          <div class="stat">
+            <span class="stat__number" data-count="15000">15.000+</span>
+            <span class="stat__label">vidas transformadas</span>
+          </div>
+          <div class="stat__divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat__number">14</span>
+            <span class="stat__label">anos de clínica</span>
+          </div>
+          <div class="stat__divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat__number">★ 4,9</span>
+            <span class="stat__label">avaliação no Google</span>
+          </div>
+        </div>
+
+        <div class="testimonials__grid">
+
+          <div class="testimonial-card fade-up">
+            <!-- ASSET-IMAGEM: depoimento-cibele
+                 Dimensão: 60x60px circular
+                 Contexto: foto de perfil da cliente (se disponível) ou inicial do nome sobre fundo bege
+                 Arquivo: assets/images/depoimento-cibele.jpg -->
+            <div class="testimonial-card__avatar" aria-hidden="true">C</div>
+            <blockquote class="testimonial-card__text">
+              "Desde a primeira vez que entrei, me senti acolhida. O ambiente transmite confiança. Mas o que faz toda a diferença é a profissional incrível que cuida de cada detalhe com carinho. Dá pra ver que ela ama o que faz, e isso reflete no resultado. Eu simplesmente amo esse lugar. Virou meu cantinho favorito de autocuidado!"
+            </blockquote>
+            <cite class="testimonial-card__author">
+              <strong>Cibele Marcia Rodrigues</strong>
+            </cite>
+          </div>
+
+          <div class="testimonial-card fade-up">
+            <div class="testimonial-card__avatar" aria-hidden="true">M</div>
+            <blockquote class="testimonial-card__text">
+              "Depois do tratamento, me sinto uma mulher completamente transformada. Com a autoestima lá em cima, mais confiante, me olhando no espelho e me amando de novo. Isso não tem preço."
+            </blockquote>
+            <cite class="testimonial-card__author">
+              <strong>Cliente Maju</strong>
+            </cite>
+          </div>
+
+          <div class="testimonial-card fade-up">
+            <div class="testimonial-card__avatar" aria-hidden="true">L</div>
+            <blockquote class="testimonial-card__text">
+              "Em uma semana já senti resultado. Adorei meu tratamento, perdi bastante medida. Indico muito esse procedimento, melhorou muito a minha pele e minhas gordurinhas."
+            </blockquote>
+            <cite class="testimonial-card__author">
+              <strong>Lyvia Costa</strong>
+            </cite>
+          </div>
+
+          <div class="testimonial-card fade-up">
+            <div class="testimonial-card__avatar" aria-hidden="true">B</div>
+            <blockquote class="testimonial-card__text">
+              "Melhor clínica de Cuiabá. Sou sempre muito bem atendida, profissionais capacitadas. Super recomendo!"
+            </blockquote>
+            <cite class="testimonial-card__author">
+              <strong>Barbara Simas</strong>
+            </cite>
+          </div>
+
+          <div class="testimonial-card fade-up">
+            <div class="testimonial-card__avatar" aria-hidden="true">J</div>
+            <blockquote class="testimonial-card__text">
+              "Super indico. Ótima profissional. Resultado garantido!"
+            </blockquote>
+            <cite class="testimonial-card__author">
+              <strong>Jessiane Marques</strong>
+            </cite>
+          </div>
+
+        </div>
+
+        <!-- ASSET-IMAGEM: galeria-resultados
+             Local: Seção de antes/depois (adicionar abaixo dos depoimentos quando as fotos estiverem disponíveis)
+             Dimensão: 400x500px por imagem, proporção 4:5
+             Contexto: Fotos de antes/depois de clientes com autorização assinada. Resultado natural, sem edição exagerada.
+             Formato: JPG/WebP
+             Arquivo: assets/images/resultado-[N]-antes.jpg e resultado-[N]-depois.jpg
+             INSTRUÇÃO: Implementar before/after slider conforme referenciado nas features do nicho quando as fotos estiverem disponíveis. -->
+
+      </div>
+    </section>
+
+    <!-- ========== FAQ / OBJEÇÕES ========== -->
+    <section class="faq" id="faq">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-eyebrow">Tire suas dúvidas</span>
+          <h2 class="section-title">Perguntas frequentes</h2>
+          <p class="section-subtitle">As dúvidas mais comuns de quem está chegando pela primeira vez.</p>
+        </div>
+
+        <div class="faq__list" role="list">
+
+          <div class="faq-item fade-up" role="listitem">
+            <button class="faq-item__question" aria-expanded="false">
+              Tenho medo de ficar com resultado artificial, exagerado.
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__answer" hidden>
+              <p>Esse é o medo mais honesto que existe nesse caminho, e é exatamente por isso que o posicionamento da Oásis é diferente. A Dra. Laryssa não aplica o que é popular. Aplica o que respeita o seu rosto. A frase que define a filosofia da clínica diz tudo: "Quando é bem feito, não parece intervenção. Parece você." Se o resultado chamar atenção, não é o resultado que a gente busca.</p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-up" role="listitem">
+            <button class="faq-item__question" aria-expanded="false">
+              Como sei se a profissional é realmente qualificada?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__answer" hidden>
+              <p>A Dra. Laryssa tem formação em dermato funcional, 14 anos de prática clínica em Cuiabá, mais de 15.000 pacientes atendidas, atualização constante com cursos nacionais e internacionais, incluindo estudos na Itália, e premiação no palco da Broadway. A Dra. Thayssa é especialista em saúde da pele e curadoria de protocolos clínicos, responsável por potencializar cada resultado na Oásis. Dois currículos reais, construídos por merecer.</p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-up" role="listitem">
+            <button class="faq-item__question" aria-expanded="false">
+              Vai doer? Quanto tempo de recuperação?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__answer" hidden>
+              <p>Depende do procedimento. Na avaliação gratuita, nossas especialistas explicam com honestidade o que esperar de cada tratamento: o que sente, quanto tempo leva, o que acontece nos dias seguintes. Você não entra no processo sem saber o que vem pela frente.</p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-up" role="listitem">
+            <button class="faq-item__question" aria-expanded="false">
+              A avaliação é realmente gratuita?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__answer" hidden>
+              <p>Sim. Você vem até a clínica, conversa com nossas especialistas, e entende o que seria o melhor tratamento para o seu caso sem pagar nada por isso. Só avança se quiser.</p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-up" role="listitem">
+            <button class="faq-item__question" aria-expanded="false">
+              Quanto tempo dura o resultado do botox e dos preenchimentos?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__answer" hidden>
+              <p>O botox tem duração média de 4 a 6 meses. O preenchimento dura de 12 a 18 meses, dependendo do produto e da região tratada. Na avaliação, a especialista explica o que esperar do seu caso específico.</p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-up" role="listitem">
+            <button class="faq-item__question" aria-expanded="false">
+              Posso fazer mais de um procedimento no mesmo dia?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__answer" hidden>
+              <p>Em alguns casos sim, mas isso depende da avaliação. Nossa equipe analisa cada situação individualmente para garantir que a combinação de procedimentos seja segura e que os resultados se potencializem, não se comprometam.</p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-up" role="listitem">
+            <button class="faq-item__question" aria-expanded="false">
+              A clínica também atende homens?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__answer" hidden>
+              <p>Sim. Harmonização facial e tratamentos corporais para homens que buscam resultado natural e discreto.</p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-up" role="listitem">
+            <button class="faq-item__question" aria-expanded="false">
+              Como funciona o Pilates? Preciso ter experiência?
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__answer" hidden>
+              <p>Não precisa de nenhuma experiência prévia. Oferecemos aula experimental gratuita para você conhecer o método, o espaço e o professor antes de qualquer compromisso.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CTA FINAL ========== -->
+    <section class="cta-final" id="contato">
+      <div class="container cta-final__inner">
+
+        <span class="section-eyebrow" style="color: var(--color-primary)" aria-hidden="true">O próximo passo é simples</span>
+
+        <h2 class="cta-final__headline fade-up">
+          Você já colocou todo mundo na frente<br>por tempo suficiente.
+        </h2>
+
+        <p class="cta-final__sub fade-up">
+          O próximo passo não precisa ser grande. Só precisa ser seu.
+        </p>
+
+        <div class="cta-final__actions fade-up">
+          <a href="https://wa.me/5565981730182?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20agendar%20minha%20avalia%C3%A7%C3%A3o%20gratuita!"
+             class="btn btn--cta btn--lg"
+             target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Agendar minha avaliação gratuita
+          </a>
+        </div>
+
+        <p class="cta-final__risk fade-up">
+          Avaliação gratuita, sem compromisso. Respondemos hoje.
+          <br>Mais de 15.000 mulheres em Cuiabá já passaram por aqui.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+
+      <div class="footer__brand">
+        <!-- ASSET-LOGO: logo-footer
+             Dimensão: 100px de largura / 30px de altura
+             Formato: SVG ou PNG transparente
+             Versão: clara (#F5F0EB) para fundo escuro do footer
+             Arquivo: assets/logo/logo-footer.svg -->
+        <a href="#hero" class="footer__logo">
+          <img src="assets/logo/logo-footer.png" alt="Oásis do Corpo" height="30" style="filter: brightness(0) invert(1);">
+        </a>
+        <p class="footer__tagline">Estética Avançada & Pilates · Cuiabá/MT</p>
+      </div>
+
+      <div class="footer__info">
+        <div class="footer__contact">
+          <h4 class="footer__label">Contato</h4>
+          <a href="tel:+5565981730182" class="footer__link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.82a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92v2z"/>
+            </svg>
+            (65) 98173-0182
+          </a>
+          <a href="https://wa.me/5565981730182" class="footer__link" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            WhatsApp
+          </a>
+          <a href="https://instagram.com/oasisdocorpo" class="footer__link" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+            @oasisdocorpo
+          </a>
+        </div>
+
+        <div class="footer__address">
+          <h4 class="footer__label">Endereço</h4>
+          <address class="footer__addr-text">
+            R. Bernardo Biancardini Jd Primavera, 70<br>
+            Jardim Primavera, Cuiabá/MT<br>
+            CEP 78030-055
+          </address>
+          <a href="https://maps.google.com/?q=Clinica+Oasis+Cuiaba+MT" class="footer__link" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            Ver no mapa
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <p class="footer__copy">© 2025 Oásis do Corpo Estética e Pilates. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== WHATSAPP FLUTUANTE ========== -->
+  <a class="whatsapp-float"
+     href="https://wa.me/5565981730182?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!"
+     target="_blank"
+     rel="noopener"
+     aria-label="Falar no WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span class="whatsapp-float__label">WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
